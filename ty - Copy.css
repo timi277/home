@@ -1,0 +1,184 @@
+/* General Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.btn {
+  background: #0aaf4c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.logo img {
+  height: 50px; /* Adjust logo size as needed */
+}
+/* Header */
+.header {
+  background: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+   position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10; /* Higher than slideshow's z-index (0) */
+    display: flex;
+    box-sizing: border-box;
+}
+
+.nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a:hover {
+  color: #0aaf4c;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  padding: 60px 40px;
+  background: #000;
+  color: white;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-content {
+  max-width: 50%;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.hero-image img {
+  width: 500px;
+  border-radius: 8px;
+}
+
+/* Strategy Section */
+.strategy {
+  display: flex;
+  padding: 60px 40px;
+  gap: 40px;
+  align-items: center;
+  background: #f9f9f9;
+}
+
+.strategy-content h2 {
+  margin-bottom: 10px;
+}
+
+.strategy-content ul {
+  margin: 15px 0;
+}
+
+
+/* Services */
+.services {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 40px;
+  background: #fff;
+  gap: 20px;
+}
+
+.service {
+  background: #f4f4f4;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  flex: 1;
+}
+
+.service h3 {
+  font-size: 2rem;
+  color: #0aaf4c;
+}
+
+.center-btn {
+  text-align: center;
+  margin-top: -30px;
+  margin-bottom: 60px;
+}
+
+/* Excellence Section */
+.excellence {
+  display: flex;
+  padding: 60px 40px;
+  background: #f9f9f9;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.excellence-text {
+  max-width: 50%;
+}
+
+.excellence p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+.excellence-img img {
+  width: 450px;
+  border-radius: 8px;
+}
+
+/* Team */
+.team {
+  padding: 60px 40px;
+  background: #fff;
+  text-align: center;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.member img {
+  width: 100%;
+  border-radius: 100%;
+}
+
+.member h4 {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #0aaf4c;
+}
+
+.member p {
+  color: #777;
+}
